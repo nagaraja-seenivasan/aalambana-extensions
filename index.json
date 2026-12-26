@@ -1,0 +1,177 @@
+{
+  "format": 1,
+  "extensions": [
+    {
+      "id": "android-kotlin",
+      "name": "Android and Kotlin",
+      "summary": "Android apps in Kotlin: screens, state, Gradle and permissions.",
+      "version": "1.0.0",
+      "needs": [
+        {
+          "cmd": "java",
+          "package": "openjdk-21",
+          "name": "Java"
+        }
+      ],
+      "files": [
+        {
+          "path": "EXTENSION.md",
+          "sha256": "ddbd3a3e7cfa873761cc62c7df5c8435cae17a6715cc98f835c3214b83d337bd"
+        },
+        {
+          "path": "library/gradle-errors.md",
+          "sha256": "8a82b08c9f69b66cc13473cadeeeaa658a6efe84c0e4552fe6815fba0a97589b"
+        },
+        {
+          "path": "library/screens.md",
+          "sha256": "d2ad6cfdc19fa841c6f6a6510249fbd0857ad4eaef69cac448b664401480aa77"
+        }
+      ]
+    },
+    {
+      "id": "calculation",
+      "name": "Calculation and probability",
+      "summary": "Sums, statistics, odds and decisions, worked out exactly and checked.",
+      "version": "1.0.0",
+      "needs": [],
+      "files": [
+        {
+          "path": "EXTENSION.md",
+          "sha256": "e16a17b7c19b24c25128fd4db9c24aba56fb9e8d92cc071728d249325487555e"
+        },
+        {
+          "path": "library/money-and-decisions.md",
+          "sha256": "485e52a92d05c855bd4ef0f3b1651b572d5521744df41a1676655815f7f47b87"
+        },
+        {
+          "path": "library/probability.md",
+          "sha256": "a6df53313580eb1f201fac03178c6711156b31f0199a0e5f33667acf5f409aff"
+        },
+        {
+          "path": "library/statistics.md",
+          "sha256": "64e4eafc6254caa74c91066d8bcfd183f6eb02126f4b2be60003d29715b472a0"
+        }
+      ]
+    },
+    {
+      "id": "data-tables",
+      "name": "Data tables",
+      "summary": "Clean, check and sum up CSV files and tables, with honest numbers.",
+      "version": "1.0.0",
+      "needs": [
+        {
+          "cmd": "sqlite3",
+          "package": "sqlite",
+          "name": "SQLite"
+        }
+      ],
+      "files": [
+        {
+          "path": "EXTENSION.md",
+          "sha256": "99aff5c77fa1a6c877df78631f0f90e213c393572d04901c5b04673d8dcf3c7f"
+        },
+        {
+          "path": "library/sqlite-csv.md",
+          "sha256": "61df0ed203f12f7f7e62d7cb513ee792a346198285c02bafb983506561eb356f"
+        }
+      ]
+    },
+    {
+      "id": "python",
+      "name": "Python",
+      "summary": "Scripts and programs with types, tests and clean environments.",
+      "version": "1.0.0",
+      "needs": [
+        {
+          "cmd": "python3",
+          "package": "python",
+          "name": "Python"
+        }
+      ],
+      "files": [
+        {
+          "path": "EXTENSION.md",
+          "sha256": "e5232d86514638317e39a1e2367bacfb6eb84f75a03bbf8894e1ff9a8b15d30b"
+        },
+        {
+          "path": "library/script-template.py",
+          "sha256": "430533d40a3a4faa951f36a104708af466dd53d1a201811e1f7812e3092894f1"
+        },
+        {
+          "path": "library/termux.md",
+          "sha256": "67337014d6e022c603de3b21b57fc87dc6e08e2f37d2ae9eaa6f0dd147ce9497"
+        }
+      ]
+    },
+    {
+      "id": "rust",
+      "name": "Rust",
+      "summary": "Cargo, compiler errors, tests and clean Rust.",
+      "version": "1.0.0",
+      "needs": [
+        {
+          "cmd": "cargo",
+          "package": "rust",
+          "name": "Rust and Cargo"
+        },
+        {
+          "cmd": "rust-analyzer",
+          "package": "rust-analyzer",
+          "name": "rust-analyzer"
+        }
+      ],
+      "files": [
+        {
+          "path": "EXTENSION.md",
+          "sha256": "3532910cbdb151face6fa6b7b75a35529c8a501591fdd84eeb16f94175d09297"
+        },
+        {
+          "path": "library/compiler-errors.md",
+          "sha256": "a98fdba21537480bf414f72fe26a81ec471952f99a37ff23461a014d432f55d7"
+        },
+        {
+          "path": "library/errors-and-tests.md",
+          "sha256": "2d2dc66662a3a3d304263e9e3ba40579a59633b97f30005c2c0f340f1928df2d"
+        }
+      ]
+    },
+    {
+      "id": "websites",
+      "name": "Websites",
+      "summary": "Pages that load fast, look right on a phone and work for everyone.",
+      "version": "1.0.0",
+      "needs": [],
+      "files": [
+        {
+          "path": "EXTENSION.md",
+          "sha256": "bac846190a2ed25515b5ee3637efca3b87656533f161b2d21921581f6252dd9e"
+        },
+        {
+          "path": "library/base.css",
+          "sha256": "04ae28cfdf59e7e28baad62a34d3770af34f5199ac5fbd375f7d1ba36b5f0e9e"
+        },
+        {
+          "path": "library/forms.md",
+          "sha256": "0194df66fc6111fa39b69e5d16a88e0a6f38e361dcdd3b0ad3622492ab6bf373"
+        }
+      ]
+    },
+    {
+      "id": "writing",
+      "name": "Writing",
+      "summary": "Letters, posts and documents that are clear and sound like a person.",
+      "version": "1.0.0",
+      "needs": [],
+      "files": [
+        {
+          "path": "EXTENSION.md",
+          "sha256": "1dd546bb8cac0fe0628508797fefed11deb6931f34e27565c5ed7879c460af47"
+        },
+        {
+          "path": "library/shapes.md",
+          "sha256": "e23cf1e5150d54babc933cbe8d4ddf00dda7f5e47216996a4f4241716dff55cb"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,17 @@
+{
+  "name": "Rust",
+  "summary": "Cargo, compiler errors, tests and clean Rust.",
+  "version": "1.0.0",
+  "needs": [
+    {
+      "cmd": "cargo",
+      "package": "rust",
+      "name": "Rust and Cargo"
+    },
+    {
+      "cmd": "rust-analyzer",
+      "package": "rust-analyzer",
+      "name": "rust-analyzer"
+    }
+  ]
+}

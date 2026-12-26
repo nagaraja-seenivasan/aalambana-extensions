@@ -1,0 +1,12 @@
+{
+  "name": "Python",
+  "summary": "Scripts and programs with types, tests and clean environments.",
+  "version": "1.0.0",
+  "needs": [
+    {
+      "cmd": "python3",
+      "package": "python",
+      "name": "Python"
+    }
+  ]
+}
