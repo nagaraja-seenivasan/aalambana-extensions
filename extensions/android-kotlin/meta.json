@@ -1,0 +1,12 @@
+{
+  "name": "Android and Kotlin",
+  "summary": "Android apps in Kotlin: screens, state, Gradle and permissions.",
+  "version": "1.0.0",
+  "needs": [
+    {
+      "cmd": "java",
+      "package": "openjdk-21",
+      "name": "Java"
+    }
+  ]
+}
